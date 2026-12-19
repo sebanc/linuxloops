@@ -90,21 +90,20 @@ Support for Linuxloops is provided in the dedicated section of the Brunch Discor
 |Gentoo|23/Openrc<br>23/Systemd|✓|✓|||
 |GLF-OS|Stable<br>Testing|✓|✓|||
 |Kali|Rolling|disk images only|||[notes][Kali-notes]|
-|KDE|Rolling|✓ (shim-signed AUR)|✓|✓|[notes][KDE-notes]|
-|Linuxmint|Zena|✓|✓|✓||
+|Linuxmint|Adrien|✓|✓|✓||
 |LMDE|Gigi|✓|✓|✓||
 |Manjaro|Stable<br>Testing|✓ (shim-signed AUR)|✓|✓|[notes][Manjaro-notes]|
 |MX|25|✓|✓|✓||
 |Neon|Stable|✓|✓|✓||
-|NixOS|26.05<br>Unstable|✓|✓|||
+|NixOS|26.11<br>Unstable|✓|✓|||
 |OpenSUSE|Leap/16.1<br>Tumbleweed|✓|✓||[notes][OpenSUSE-notes]|
-|Pop|24.04|✓|✓|✓||
+|Pop|26.04|✓|✓|✓||
 |Proxmox|VE9|✓|✓|||
 |Qubes|4.3.2||||[notes][Qubes-notes]|
 |RockyLinux|10|✓||||
 |SteamOS|Main<br>Staging|✓ (shim-signed AUR)|✓|✓|[notes][SteamOS-notes]|
 |Tails|Stable|✓|||[notes][Tails-notes]|
-|Ubuntu|24.04<br>26.04|✓|✓|✓||
+|Ubuntu|26.04<br>26.10|✓|✓|✓||
 |Void|Current|||||
 |Zorin|18|✓|✓|✓||
 
