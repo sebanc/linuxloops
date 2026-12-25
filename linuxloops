@@ -10226,7 +10226,7 @@ DEBIAN_FRONTEND=noninteractive apt install --purge -y ${desktop_base} lightdm sl
 	'Cinnamon')
 	default_session="cinnamon"
 	install_desktop="
-DEBIAN_FRONTEND=noninteractive apt install --purge -y ${desktop_base} lightdm slick-greeter ubuntucinnamon-lightdm-theme ubuntucinnamon-desktop-minimal gnome-terminal nemo network-manager-gnome gnome-keyring libpam-gnome-keyring blueman mate-polkit papirus-icon-theme notification-daemon update-manager xdg-desktop-portal-gtk cinnamon-l10n
+DEBIAN_FRONTEND=noninteractive apt install --purge -y ${desktop_base} lightdm slick-greeter ubuntucinnamon-lightdm-theme ubuntucinnamon-desktop-minimal cinnamon gnome-terminal nemo network-manager-gnome gnome-keyring libpam-gnome-keyring blueman mate-polkit papirus-icon-theme notification-daemon update-manager xdg-desktop-portal-gtk cinnamon-l10n
 "
 	;;
 	'Cinnamon/Full')
@@ -11300,7 +11300,12 @@ elif [ "${distribution}" == "Pop" ]; then
 	cat >"${bootstrapdir}"/install_scripts/install_nvidia <<INSTALLNVIDIA
 #!/bin/bash
 set -e
+dpkg-divert --rename --local --add /bin/uname
+echo -e '#!/bin/bash\nif [ "\$1" == "-r" ]; then echo "\$(ls /lib/modules/ | head -1)"; exit 0; else exec /bin/uname.distrib "\$@"; fi' > /bin/uname
+chmod 0755 /bin/uname
 DEBIAN_FRONTEND=noninteractive apt install --purge -y system76-driver-nvidia
+rm /bin/uname
+dpkg-divert --rename --local --remove /bin/uname
 INSTALLNVIDIA
 elif [ "${distribution}" == "SteamOS" ]; then
 	cat >"${bootstrapdir}"/install_scripts/install_nvidia <<INSTALLNVIDIA
